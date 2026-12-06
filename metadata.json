@@ -1,0 +1,6 @@
+{
+  "name": "CargoPulse",
+  "description": "Offline-first Indian courier and cargo operations app for managing shipments, quotations, GST billing, and porter expenses in INR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
